@@ -1,0 +1,3 @@
+# Reference copies of research code. They are kept as written and are not linted.
+[lint]
+ignore = ["ALL"]
